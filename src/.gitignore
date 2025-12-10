@@ -1,0 +1,17 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.vscode/
+
+# veri seti (büyük wav dosyaları)
+data/CREMA-D/AudioWAV/
+
+# modeller (istersen atmayabilirsin)
+models/*.pth
+
+# sanal ortam varsa
+.venv/
+env/
+venv/
