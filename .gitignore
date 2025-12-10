@@ -5,13 +5,13 @@ __pycache__/
 # IDE
 .vscode/
 
-# veri seti (büyük wav dosyaları)
+# veri seti
 data/CREMA-D/AudioWAV/
 
-# modeller (istersen atmayabilirsin)
+# modeller
 models/*.pth
 
-# sanal ortam varsa
+# sanal ortam
+venv/
 .venv/
 env/
-venv/
